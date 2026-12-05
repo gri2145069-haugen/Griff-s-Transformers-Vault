@@ -359,9 +359,6 @@ p {
     .title-row {
         flex-direction: column;
     }
-}
-
-
 
 
 .name-row {
@@ -388,11 +385,15 @@ textarea[rows="6"] {
     height: 180px;
 }
 
-.bottom-video {
-    width: 100%;
+
+.video-section {
+    width: 90%;
     text-align: center;
+    margin: 50px auto;
 }
 
-.bottom-video iframe {
-    display: inline-block;
-}
+.video-section video {
+    width: 60%;
+    max-width: 600px;
+    display: block;
+    margin: 0 auto;
